@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "web-llm-bridge": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Web LLM Bridge",
+      "options": {
+        "baseURL": "http://127.0.0.1:3210/v1",
+        "apiKey": "not-needed"
+      },
+      "models": {
+        "gemini-web": {
+          "name": "Gemini (web)"
+        },
+        "chatgpt-web": {
+          "name": "ChatGPT (web)"
+        }
+      }
+    }
+  }
+}

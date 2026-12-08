@@ -1,0 +1,29 @@
+{
+  "name": "web-llm-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local OpenAI-compatible API backed by the Gemini and ChatGPT web UIs (persistent browser sessions).",
+  "scripts": {
+    "serve": "tsx src/index.ts serve",
+    "dev": "tsx watch src/index.ts serve",
+    "login": "tsx src/index.ts login",
+    "ask": "tsx src/index.ts ask",
+    "smoke": "tsx scripts/smoke.ts",
+    "smoke:chat": "tsx scripts/smoke-chat.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
